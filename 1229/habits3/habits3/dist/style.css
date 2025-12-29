@@ -1,0 +1,79 @@
+/* style_content.css - 調整為與首頁一致的導航風格 */
+body {
+    font-family: '微軟正黑體', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f4f4f9; /* 淺灰色背景 */
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center; /* 讓導航與標題置中 */
+}
+
+header {
+    background-color: #34495e; /* 深藍灰色標題 */
+    color: white;
+    padding: 20px 0;
+}
+
+/* 導航列樣式 - 與 style_home.css 相似 */
+nav {
+    background-color: #556b2f; /* 軍綠色 */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* 置中導航選項 */
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #6a8043;
+}
+
+/* 主要內容區域 */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    text-align: left; /* 讓內容文字靠左對齊，保持閱讀性 */
+}
+
+main h2, main h3 {
+    color: #e67e22; /* 橙色強調標題 */
+    border-bottom: 2px solid #e67e22;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+main ul {
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative; /* 確保 Footer 在內容之後 */
+    width: 100%;
+    margin-top: 20px;
+}
